@@ -1,0 +1,22 @@
+# Tilla backend — production dependencies
+
+# Core
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+djangorestframework-simplejwt>=5.3.0
+django-cors-headers>=4.2.0
+
+# Production server
+gunicorn>=21.2.0
+
+# PostgreSQL driver
+psycopg2-binary>=2.9.9
+
+# Database URL parsing (reads DATABASE_URL env var from Railway/Render/Supabase)
+dj-database-url>=2.1.0
+
+# Static file serving without nginx
+whitenoise>=6.6.0
+
+# Pillow removed — screenshot upload feature was removed in Phase 2/3
+python-dotenv>=1.0.0
